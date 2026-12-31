@@ -1,0 +1,149 @@
+:root {
+  /* Base palette and status colors */
+  --artwork-ring: #ffffff80;
+  --urgent: #b91c1c;
+  --caution: #92400e;
+  --unit: #475569;
+  --price: #334155;
+  --canvas: #f5f7f6;
+  --coral: #e58760;
+  --leaf-50: #f2f5e9;
+  --leaf-100: #e7f0dc;
+  --leaf-300: #c7d99f;
+
+  /* Core */
+  --surface: #fff;
+  --forest: #103f35;
+  --emerald: #066343;
+  --amber: #f4b942;
+  --cream: #fff8ed;
+  --border: #dce5df;
+  --secondary: #52645e;
+
+  /* Retailers */
+  --tesco: #124aa6;
+  --supervalu: #b21432;
+  --aldi: #a43e05;
+  --dunnes: #7132a9;
+  --lidl: #006961;
+
+  /* Promotions */
+  --clubcard: #ffdf00;
+  --clubcard-ink: #002f6c;
+  --rewards: #ce1026;
+  --rewards-panel: #a31c35;
+  --clubcard-detail: #ffdf32;
+  --clubcard-detail-ink: #004b93;
+  --rewards-detail: #b51d35;
+  --discount: #b84a22;
+  --savings: #f1f5e8;
+  --savings-ink: #4f713b;
+
+  /* Cards and filters */
+  --title: #263b2b;
+  --metadata: #6a7367;
+  --category: #586555;
+  --previous-price: #636b60;
+  --divider: #c3c6bd;
+  --card: #e9ece3;
+  --card-hover: #d7dfca;
+  --filter: #fbfcf8;
+  --filter-ink: #667064;
+  --filter-label: #535e50;
+  --filter-heading: #f7faf7;
+  --filter-summary: #436257;
+  --search: #888f84;
+  --placeholder: #a1a69d;
+  --eyebrow: #505f46;
+  --select: #60695e;
+
+  /* Product artwork */
+  --olive: #eff1e5;
+  --olive-ink: #557445;
+  --peach: #f5e9d8;
+  --peach-ink: #cf9a43;
+  --rose: #f4e8e5;
+  --rose-ink: #d7775e;
+  --sage: #e8eee1;
+  --sage-ink: #65835c;
+  --honey: #f3eedc;
+  --honey-ink: #d4a852;
+  --mint: #e7edeb;
+  --mint-ink: #668d80;
+  --artwork-label: #47553e;
+
+  /* Dashboard */
+  --logo: #d9e8a4;
+  --fresh: #85ba67;
+  --dot: #a9ada3;
+  --hero-orb: #e8edcf;
+  --hero-caption: #fffdf5;
+  --hero-caption-ink: #667052;
+  --hero-accent: #efa26b;
+  --hero-copy: #73796e;
+  --hero-meta: #747b6f;
+  --stats: #edeee7;
+  --stats-copy: #727a65;
+  --stats-gold: #fff3d4;
+  --stats-gold-ink: #ad7933;
+  --stats-coral: #fce8dd;
+  --stats-coral-ink: #d97852;
+  --footer: #526249;
+
+  /* States */
+  --skeleton: #f0f1eb;
+  --shimmer: #f8f8f4;
+  --error: #a4563f;
+  --message: #445344;
+  --pagination: #455344;
+
+  /* Controls and layout */
+  --primary: #173d32;
+  --note: #52645a;
+  --regular: #64748b;
+  --warning: #94500e;
+  --save-border: #b9d8c8;
+  --control-border: #cdd9cf;
+  --reset-border: #d2e7d9;
+  --saved: #d4eadb;
+  --hero-light: #d5e6db;
+  --hero-highlight: #d5ecaa;
+  --selected: #dcebcf;
+  --panel-border: #dfe6df;
+  --active: #e0f0e7;
+  --row-border: #e4e9e3;
+  --highlight: #e4f2e9;
+  --soft-border: #e5eee9;
+  --save: #f0f8f3;
+  --warning-border: #f1ddba;
+  --action-hover: #ffcb60;
+
+  /* Shadows and overlays */
+  --badge-shadow: #0001;
+  --tile-shadow: #103f3508;
+  --overlay: #ffffff14;
+  --overlay-border: #ffffff35;
+  --hero-shadow: #4c553328;
+
+  --ink: #17332c;
+  --muted: #556250;
+}
+
+.store-tesco {
+  --store: var(--tesco);
+}
+.store-supervalu {
+  --store: var(--supervalu);
+}
+.store-aldi {
+  --store: var(--aldi);
+}
+.store-dunnes {
+  --store: var(--dunnes);
+}
+.store-lidl {
+  --store: var(--lidl);
+}
+.store-other {
+  --store: hsl(var(--store-index, 0) 65% 28%);
+}

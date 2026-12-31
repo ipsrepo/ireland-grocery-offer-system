@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.vercel/
+.netlify/
+node_modules/
+.venv/
+__pycache__/
+.idea/
+dist/

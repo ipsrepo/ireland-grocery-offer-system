@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta
+      name="description"
+      content="Find today's best grocery deals across Ireland's leading supermarkets."
+    />
+    <link rel="icon" href="/src/basket.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://dm.emea.cms.aldi.cx" />
+    <link rel="preconnect" href="https://images.cdn.dunnesstoresgrocery.com" />
+    <link rel="preconnect" href="https://images.cdn.shop.supervalu.ie" />
+    <link rel="preconnect" href="https://digitalcontent.api.tesco.com" />
+    <script>
+      // Start the detail request while the application bundle downloads.
+      const detailRoute = location.pathname.match(/^\/offers\/(\d+)\/?$/);
+      if (detailRoute) {
+        const preload = document.createElement('link');
+        preload.rel = 'preload';
+        preload.as = 'fetch';
+        preload.crossOrigin = 'anonymous';
+        preload.href = '/api/offers/' + detailRoute[1];
+        document.head.append(preload);
+      }
+    </script>
+    <title>Irish grocery offers</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
