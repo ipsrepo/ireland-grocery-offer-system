@@ -5,6 +5,20 @@ Include backend/config/supabase-root.crt and both package-lock.json files.
 
 ## Vercel
 
+The connected project `goodbasket-api` deploys changes in `backend/` from
+`main`. The branch rule lives in `backend/vercel.json`. The project's Ignored
+Build Step runs from `backend/` with system environment variables enabled.
+It skips other branches and compares the backend tree against the previous
+deployed commit so a push containing multiple commits is checked together.
+
+```sh
+if [ "$VERCEL_GIT_COMMIT_REF" != "main" ]; then exit 0; fi; git diff --quiet "${VERCEL_GIT_PREVIOUS_SHA:-HEAD^}" HEAD -- .
+```
+
+An unchanged tree returns 0 and skips the build. A changed tree returns 1
+and starts the build. Check the commit SHA in Vercel Deployments and verify
+[API health](https://goodbasket-api.vercel.app/api/health) after deployment.
+
 Choose `backend` as the project root and Express as the framework.
 Use automatic detection of `app.js`. Leave build and output overrides empty.
 Set the following environment variables for the target environment.
